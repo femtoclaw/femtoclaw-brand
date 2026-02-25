@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs><style>.s{fill:none;stroke:#FFFFFF;stroke-width:14;stroke-linejoin:round;stroke-linecap:round}</style></defs>
+  <path class="s" d="M128 24 206 68v120l-78 44-78-44V68z"/>
+  <path class="s" d="M128 56 176 84v56l-48 28-48-28V84z"/>
+  <path class="s" d="M80 84l96 56M176 84 80 140M128 56v112"/>
+  <path class="s" d="M48 164c10-12 26-20 44-20"/>
+  <path class="s" d="M208 164c-10-12-26-20-44-20"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs><style>.s{fill:none;stroke:#6366F1;stroke-width:18;stroke-linejoin:round;stroke-linecap:round}</style></defs>
+  <path class="s" d="M128 28 200 70v116l-72 42-72-42V70z"/>
+  <path class="s" d="M92 98l72 42M164 98 92 140"/>
+  <path class="s" d="M128 70v116"/>
+</svg>
